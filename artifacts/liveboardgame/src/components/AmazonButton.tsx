@@ -16,7 +16,7 @@ export function AmazonButton({ variant = 'default', children, className = '', ..
 
   return (
     <a 
-      href="https://www.amazon.com" 
+      href="https://www.amazon.com/dp/B01LXMS8DM" 
       target="_blank" 
       rel="noopener noreferrer"
       className={`${baseClasses} ${variantClasses[variant]} ${className}`}
