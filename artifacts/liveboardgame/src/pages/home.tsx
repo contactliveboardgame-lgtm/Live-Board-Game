@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { Users, Zap, Trophy, Tv, CheckCircle2, Star, Layers } from 'lucide-react';
+import { Users, Zap, Trophy, Tv, CheckCircle2, Star, Layers, Youtube, Facebook, Twitter, Instagram } from 'lucide-react';
 import { StickyHeader } from '@/components/StickyHeader';
 import { AmazonButton } from '@/components/AmazonButton';
 import { RevealSection } from '@/components/RevealSection';
@@ -289,6 +289,34 @@ export default function Home() {
           </div>
         </section>
 
+        {/* YOUTUBE VIDEO */}
+        <section className="py-24 bg-white px-4 sm:px-6 lg:px-8">
+          <div className="max-w-4xl mx-auto text-center">
+            <RevealSection>
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-red-50 border border-red-100 text-sm font-medium text-red-600 mb-6">
+                <Youtube className="w-4 h-4" />
+                Watch It in Action
+              </div>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">See Live Board Game Live</h2>
+              <p className="text-lg text-muted-foreground mb-12 max-w-xl mx-auto">
+                Watch how Live Board Game turns any watch party into an electric experience for everyone in the room.
+              </p>
+            </RevealSection>
+
+            <RevealSection delay={150}>
+              <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-black/10 border border-gray-100 aspect-video">
+                <iframe
+                  src="https://www.youtube.com/embed/QbPkOAp3fNU"
+                  title="Live Board Game – See It In Action"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full"
+                />
+              </div>
+            </RevealSection>
+          </div>
+        </section>
+
         {/* FINAL CTA */}
         <section className="py-32 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-gray-50/50 border-t border-black/[0.02]">
           <div className="absolute inset-0 bg-gradient-to-b from-transparent to-orange-50/40 -z-10" />
@@ -319,24 +347,62 @@ export default function Home() {
       </main>
 
       {/* FOOTER */}
-      <footer className="bg-white border-t border-gray-100 py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-          <div className="flex items-center gap-2">
-            <div className="w-6 h-6 rounded bg-gradient-to-br from-primary to-orange-400 flex items-center justify-center">
-              <div className="w-2 h-2 rounded-full bg-white" />
+      <footer className="bg-white border-t border-gray-100 pt-16 pb-8 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          {/* Top row */}
+          <div className="flex flex-col md:flex-row justify-between items-start gap-10 mb-12">
+            {/* Brand */}
+            <div className="flex-1">
+              <div className="flex items-center gap-2 mb-3">
+                <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-primary to-orange-400 flex items-center justify-center">
+                  <div className="w-2.5 h-2.5 rounded-full bg-white" />
+                </div>
+                <span className="font-bold text-xl">Live Board Game</span>
+              </div>
+              <p className="text-sm text-muted-foreground max-w-xs leading-relaxed">
+                World's 1st board game played while watching live sports. Predict. Play. Win.
+              </p>
             </div>
-            <span className="font-semibold text-lg">Live Board Game</span>
+
+            {/* Social links */}
+            <div>
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-4">Follow Us</p>
+              <div className="flex items-center gap-3">
+                {[
+                  { href: "https://www.facebook.com/liveboardgame", icon: <Facebook className="w-4 h-4" />, label: "Facebook" },
+                  { href: "https://x.com/Liveboardgame", icon: <Twitter className="w-4 h-4" />, label: "Twitter / X" },
+                  { href: "https://www.youtube.com/@liveboardgamecontact4534", icon: <Youtube className="w-4 h-4" />, label: "YouTube" },
+                  { href: "https://www.instagram.com/liveboardgame", icon: <Instagram className="w-4 h-4" />, label: "Instagram" },
+                ].map((s) => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={s.label}
+                    className="w-9 h-9 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center text-muted-foreground hover:text-foreground hover:border-gray-300 hover:bg-gray-100 transition-all"
+                  >
+                    {s.icon}
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            {/* Links */}
+            <div>
+              <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-4">Info</p>
+              <div className="flex flex-col gap-2 text-sm text-muted-foreground">
+                <a href="mailto:info@liveboardgame.com" className="hover:text-foreground transition-colors">info@liveboardgame.com</a>
+                <a href="https://liveboardgame.com/?page_id=56" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Terms & Conditions</a>
+                <a href="https://liveboardgame.com/?page_id=60" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Return Policy</a>
+              </div>
+            </div>
           </div>
 
-          <div className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Live Board Game. All rights reserved.
-          </div>
-
-          <div className="flex gap-6 text-sm text-muted-foreground">
-            <a href="mailto:hello@liveboardgame.com" className="hover:text-foreground transition-colors">
-              hello@liveboardgame.com
-            </a>
-            <a href="#" className="hover:text-foreground transition-colors">Privacy Policy</a>
+          {/* Bottom copyright */}
+          <div className="border-t border-gray-100 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-muted-foreground">
+            <span>© {new Date().getFullYear()} RR Software Technologies Inc. All rights reserved.</span>
+            <span>All products sold exclusively on Amazon.com</span>
           </div>
         </div>
       </footer>
