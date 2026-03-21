@@ -5,14 +5,8 @@ import { AmazonButton } from '@/components/AmazonButton';
 import { RevealSection } from '@/components/RevealSection';
 
 import imgFront from '@assets/1_Final_Front_copy_1774132878386.jpg';
-import imgSideCenter from '@assets/2_Final_Center_Side_copy_1774132878387.jpg';
-import imgSideL from '@assets/3_Final_Side_L_copy_1774132878387.jpg';
-import imgTop from '@assets/4_Final_Top_copy_1774132878387.jpg';
-import imgSideR from '@assets/5_Final_Side_R_copy_1774132878387.jpg';
 import imgBoardCloseup1 from '@assets/6_Final_Full_closeup1_copy_1774132878387.png';
-import imgBoardCloseup2 from '@assets/7_Final_Full_Closeup2_copy_1774132878387.jpeg';
 import imgBoardFull1 from '@assets/8_Final_Full_Pic1_copy_1774132878387.jpg';
-import imgBoardFull2 from '@assets/9_Final_Full_Pic2_copy_1774132878387.jpg';
 
 export default function Home() {
   useEffect(() => {
@@ -216,64 +210,6 @@ export default function Home() {
                 </div>
               </RevealSection>
             </div>
-          </div>
-        </section>
-
-        {/* PRODUCT SHOWCASE — BOX ANGLES */}
-        <section className="py-24 bg-white px-4 sm:px-6 lg:px-8 overflow-hidden">
-          <div className="max-w-7xl mx-auto">
-            <RevealSection>
-              <div className="text-center mb-16">
-                <h2 className="text-3xl md:text-4xl font-bold mb-4">Live Board Game: Football Edition</h2>
-                <p className="text-lg text-muted-foreground max-w-xl mx-auto">
-                  Premium quality components. A football field board, chips, tokens, and everything you need to play along with the live game.
-                </p>
-              </div>
-            </RevealSection>
-
-            {/* 5-box showcase row */}
-            <RevealSection delay={100}>
-              <div className="flex flex-wrap justify-center items-end gap-4 lg:gap-6 mb-16">
-                {[
-                  { src: imgSideL, alt: "Box left side view" },
-                  { src: imgSideCenter, alt: "Box center side view" },
-                  { src: imgFront, alt: "Box front — main product view" },
-                  { src: imgTop, alt: "Box top view" },
-                  { src: imgSideR, alt: "Box right side view" },
-                ].map((img, i) => (
-                  <div
-                    key={i}
-                    className={`rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-500 hover:-translate-y-1 ${
-                      i === 2 ? 'w-48 lg:w-56' : 'w-36 lg:w-44'
-                    }`}
-                    style={{ transform: i === 2 ? undefined : `rotate(${(i - 2) * 3}deg)` }}
-                  >
-                    <img src={img.src} alt={img.alt} className="w-full h-auto" />
-                  </div>
-                ))}
-              </div>
-            </RevealSection>
-
-            {/* Gameplay board images */}
-            <div className="grid md:grid-cols-2 gap-6">
-              <RevealSection direction="left">
-                <div className="rounded-3xl overflow-hidden shadow-xl border border-gray-100">
-                  <img src={imgBoardFull2} alt="Live Board Game full setup with chips on the board" className="w-full h-auto" />
-                </div>
-              </RevealSection>
-              <RevealSection direction="right">
-                <div className="rounded-3xl overflow-hidden shadow-xl border border-gray-100">
-                  <img src={imgBoardCloseup2} alt="Live Board Game board close-up with game in progress" className="w-full h-auto" />
-                </div>
-              </RevealSection>
-            </div>
-
-            <RevealSection delay={300}>
-              <div className="mt-12 text-center">
-                <p className="text-sm text-muted-foreground mb-6 font-medium uppercase tracking-wider">All products sold exclusively on Amazon</p>
-                <AmazonButton variant="large" />
-              </div>
-            </RevealSection>
           </div>
         </section>
 
