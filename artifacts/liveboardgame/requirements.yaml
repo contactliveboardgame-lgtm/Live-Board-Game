@@ -1,0 +1,17 @@
+packages:
+  "lucide-react": "Icons for value propositions and features"
+
+images:
+  - path: "artifacts/liveboardgame/public/images/hero-gradient.png"
+    description: "Abstract soft gradient mesh in warm colors, amber, orange, peach, and soft white. Premium, elegant, smooth blur, Apple-inspired aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/liveboardgame/public/images/product-box.png"
+    description: "A premium modern board game box floating on a pure white background. Minimalist design, soft elegant lighting, subtle shadow underneath."
+    aspect_ratio: "4:3"
+  - path: "artifacts/liveboardgame/public/images/gameplay-abstract.png"
+    description: "Abstract 3D shapes representing board game pieces (meeples, cards, dice) in a clean white environment with vibrant orange and amber accents. Premium soft lighting."
+    aspect_ratio: "16:9"
+
+notes:
+  - Single page static landing page, no backend integration required.
+  - Using IntersectionObserver for scroll animations without external libraries.

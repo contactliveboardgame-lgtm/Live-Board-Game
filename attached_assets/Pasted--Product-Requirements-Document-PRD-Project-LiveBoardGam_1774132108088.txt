@@ -1,0 +1,238 @@
+# Product Requirements Document (PRD)
+
+## Project: LiveBoardGame Website Revamp
+
+---
+
+## 1. Overview
+
+Revamp the existing LiveBoardGame website into a modern, minimal, high-conversion product showcase site. The primary goal is to clearly communicate the product value and drive users to purchase via Amazon.
+
+The new site should reflect a clean, premium aesthetic inspired by Apple.com:
+
+* Minimal text
+* Strong visuals
+* Clear hierarchy
+* Smooth scrolling experience
+* Focus on one primary product
+
+---
+
+## 2. Goals
+
+### Primary Goals
+
+* Increase click-through rate to Amazon purchase page
+* Improve trust and perceived product quality
+* Modernize brand presentation
+
+### Secondary Goals
+
+* Make the site mobile-first and responsive
+* Improve page load speed
+* Enable easy updates (simple structure for future edits)
+
+---
+
+## 3. Target Audience
+
+* Families and board game enthusiasts
+* Parents looking for interactive games
+* Casual gamers
+* Gift buyers
+
+---
+
+## 4. Key Features
+
+### 4.1 Homepage (Single Page Experience)
+
+The entire site can function as a scrolling landing page with sections:
+
+#### Section 1: Hero (Above the Fold)
+
+* Large product image or lifestyle image
+* Headline: short, bold, benefit-driven
+* Subheadline: 1 sentence explaining the product
+* Primary CTA button:
+
+  * “Buy on Amazon” (links to Amazon page)
+
+#### Section 2: Product Value Proposition
+
+* 3–4 key benefits with icons
+* Example structure:
+
+  * Easy to play
+  * Fun for all ages
+  * Interactive experience
+  * Great for parties
+
+#### Section 3: How It Works
+
+* Simple 3-step visual explanation
+* Use images or illustrations
+* Keep text minimal
+
+#### Section 4: Product Showcase
+
+* High-quality images of the board game
+* Optional: hover effects or carousel
+* Clean layout with spacing
+
+#### Section 5: Social Proof (Optional but Recommended)
+
+* Amazon rating summary or quotes
+* Short testimonials
+
+#### Section 6: Call To Action (Repeat)
+
+* Strong CTA: “Get Yours on Amazon”
+* Reinforce urgency or value
+
+#### Section 7: Footer
+
+* Contact email
+* Minimal links
+* Copyright
+
+---
+
+## 5. Design Requirements
+
+### 5.1 Visual Style
+
+* Inspired by Apple.com
+* Clean, spacious layout
+* Lots of white space
+* Grid-based alignment
+* Large typography
+
+### 5.2 Color Palette
+
+* Primary: White / light background
+* Secondary: Black / dark text
+* Accent: subtle highlight color (e.g., blue or orange for CTA)
+
+### 5.3 Typography
+
+* Sans-serif font (modern)
+* Large headings
+* Clear hierarchy (H1, H2, body)
+
+### 5.4 Imagery
+
+* High-resolution product images
+* Lifestyle images preferred over plain product shots
+* Minimal clutter
+
+---
+
+## 6. UX Requirements
+
+* Smooth scrolling between sections
+* Sticky header with CTA button
+* Mobile-first responsive design
+* Fast loading (optimized images)
+* Simple navigation (or no nav, just scroll)
+
+---
+
+## 7. Functional Requirements
+
+* Amazon CTA buttons must:
+
+  * Open in a new tab
+  * Be visible in multiple sections
+
+* Optional enhancements:
+
+  * Simple animation (fade-in on scroll)
+  * Image carousel
+
+---
+
+## 8. Technical Requirements
+
+* Build using modern frontend stack (HTML/CSS/JS or React)
+
+* Fully responsive across devices
+
+* SEO basics:
+
+  * Proper meta title and description
+  * Alt text for images
+
+* Performance:
+
+  * Optimize images
+  * Lazy loading
+
+---
+
+## 9. Content Requirements
+
+### Copy Guidelines
+
+* Short, clear, benefit-focused
+* Avoid long paragraphs
+* Use headlines instead of text blocks
+
+### Tone
+
+* Friendly
+* Confident
+* Simple
+
+---
+
+## 10. Success Metrics
+
+* Increase Amazon click-through rate
+* Lower bounce rate
+* Improved mobile engagement
+
+---
+
+## 11. Future Enhancements (Optional)
+
+* Add video demo section
+* Add email capture
+* Add multiple products
+
+---
+
+## 12. Example CTA Copy
+
+* “Buy Now on Amazon”
+* “Get Yours Today”
+* “See It on Amazon”
+
+---
+
+## 13. Notes for Replit AI
+
+* Generate a clean, Apple-style landing page
+* Use sections with smooth scrolling
+* Focus on visual hierarchy
+* Keep everything minimal and modern
+* Optimize for mobile first
+
+---
+
+## 14. Deliverable
+
+A single-page responsive website that:
+
+* Looks premium
+* Loads fast
+* Clearly explains the product
+* Drives users to Amazon
+
+---
+
+END OF PRD
+
+---
+
+If you want, I can also generate **actual website code (React or simple HTML/CSS)** that matches this PRD so you can drop it straight into Replit.

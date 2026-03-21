@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "LiveBoardGame"
+version = "1.0.0"
+id = "artifacts/liveboardgame"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24623
+
+[services.development]
+run = "pnpm --filter @workspace/liveboardgame run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/liveboardgame", "run", "build" ]
+publicDir = "artifacts/liveboardgame/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24623"
+BASE_PATH = "/"
