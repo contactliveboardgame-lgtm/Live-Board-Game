@@ -79,52 +79,56 @@
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 0 0% 100%; 
-  --foreground: 240 10% 3.9%; 
+  /* Warm white base — barely perceptible warmth, never clinical */
+  --background: 36 33% 99%;
+  --foreground: 222 47% 10%;
 
-  --border: 240 5.9% 90%; 
+  /* Subtle warm-toned border */
+  --border: 220 16% 91%;
 
-  --card: 0 0% 100%; 
-  --card-foreground: 240 10% 3.9%; 
-  --card-border: 240 5.9% 90%; 
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 10%;
+  --card-border: 220 16% 91%;
 
-  --sidebar: 0 0% 98%; 
-  --sidebar-foreground: 240 5.3% 26.1%; 
-  --sidebar-border: 240 5.9% 90%; 
-  --sidebar-primary: 240 5.9% 10%; 
-  --sidebar-primary-foreground: 0 0% 98%; 
-  --sidebar-accent: 240 4.8% 95.9%; 
-  --sidebar-accent-foreground: 240 5.9% 10%; 
-  --sidebar-ring: 217.2 91.2% 59.8%; 
+  --sidebar: 36 20% 98%;
+  --sidebar-foreground: 222 30% 22%;
+  --sidebar-border: 220 16% 91%;
+  --sidebar-primary: 222 47% 12%;
+  --sidebar-primary-foreground: 0 0% 98%;
+  --sidebar-accent: 220 16% 95%;
+  --sidebar-accent-foreground: 222 47% 12%;
+  --sidebar-ring: 38 92% 50%;
 
-  --popover: 0 0% 100%; 
-  --popover-foreground: 240 10% 3.9%; 
-  --popover-border: 240 5.9% 90%; 
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 10%;
+  --popover-border: 220 16% 91%;
 
-  /* Amazon Orange/Amber */
-  --primary: 38 92% 50%; 
-  --primary-foreground: 0 0% 100%; 
+  /* Amazon Orange/Amber — unchanged */
+  --primary: 38 92% 50%;
+  --primary-foreground: 0 0% 100%;
 
-  --secondary: 240 4.8% 95.9%; 
-  --secondary-foreground: 240 5.9% 10%; 
+  /* Warm light gray for secondary surfaces */
+  --secondary: 220 16% 95%;
+  --secondary-foreground: 222 47% 10%;
 
-  --muted: 240 4.8% 95.9%; 
-  --muted-foreground: 240 3.8% 46.1%; 
+  /* Muted surfaces and text */
+  --muted: 220 16% 96%;
+  --muted-foreground: 220 12% 44%;
 
-  --accent: 240 4.8% 95.9%; 
-  --accent-foreground: 240 5.9% 10%; 
+  --accent: 220 16% 95%;
+  --accent-foreground: 222 47% 10%;
 
-  --destructive: 0 84.2% 60.2%; 
-  --destructive-foreground: 0 0% 98%; 
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
 
-  --input: 240 5.9% 90%; 
-  --ring: 38 92% 50%; 
-  
-  --chart-1: 12 76% 61%; 
-  --chart-2: 173 58% 39%; 
-  --chart-3: 197 37% 24%; 
-  --chart-4: 43 74% 66%; 
-  --chart-5: 27 87% 67%; 
+  --input: 220 16% 91%;
+  --ring: 38 92% 50%;
+
+  --chart-1: 38 92% 50%;
+  --chart-2: 222 47% 35%;
+  --chart-3: 197 50% 40%;
+  --chart-4: 43 74% 60%;
+  --chart-5: 15 80% 55%;
 
   --app-font-sans: 'Inter', sans-serif;
   --app-font-serif: Georgia, serif;
