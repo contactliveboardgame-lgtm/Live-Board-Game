@@ -10,8 +10,8 @@ export function AmazonButton({ variant = 'default', children, className = '', ..
   const baseClasses = "group relative inline-flex items-center justify-center font-medium overflow-hidden transition-all duration-300 ease-out";
   
   const variantClasses = {
-    default: "px-6 py-3 text-sm rounded-full bg-primary text-primary-foreground shadow-sm hover:shadow-md hover:-translate-y-0.5 active:translate-y-0",
-    large: "px-8 py-4 text-lg rounded-full bg-primary text-primary-foreground shadow-md hover:shadow-xl hover:-translate-y-1 active:translate-y-0"
+    default: "px-6 py-3 text-sm rounded-full bg-amber-500 text-white shadow-sm hover:bg-amber-400 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0",
+    large: "px-8 py-4 text-lg rounded-full bg-amber-500 text-white shadow-md hover:bg-amber-400 hover:shadow-xl hover:-translate-y-1 active:translate-y-0"
   };
 
   return (
