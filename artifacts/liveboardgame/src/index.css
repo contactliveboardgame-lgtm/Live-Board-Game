@@ -103,8 +103,8 @@
   --popover-foreground: 222 47% 10%;
   --popover-border: 220 16% 91%;
 
-  /* Indigo-blue accent */
-  --primary: 220 82% 56%;
+  /* Teal accent */
+  --primary: 172 65% 36%;
   --primary-foreground: 0 0% 100%;
 
   /* Warm light gray for secondary surfaces */
@@ -122,7 +122,7 @@
   --destructive-foreground: 0 0% 98%;
 
   --input: 220 16% 91%;
-  --ring: 220 82% 56%;
+  --ring: 172 65% 36%;
 
   --chart-1: 38 92% 50%;
   --chart-2: 222 47% 35%;
