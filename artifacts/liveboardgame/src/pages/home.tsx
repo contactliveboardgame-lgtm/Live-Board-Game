@@ -392,7 +392,7 @@ export default function Home() {
             <div>
               <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-4">Info</p>
               <div className="flex flex-col gap-2 text-sm text-muted-foreground">
-                <a href="mailto:info@liveboardgame.com" className="hover:text-foreground transition-colors">info@liveboardgame.com</a>
+                <a href="mailto:contact.liveboardgame@gmail.com" className="hover:text-foreground transition-colors">contact.liveboardgame@gmail.com</a>
                 <a href="https://liveboardgame.com/?page_id=56" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Terms & Conditions</a>
                 <a href="https://liveboardgame.com/?page_id=60" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Return Policy</a>
               </div>
