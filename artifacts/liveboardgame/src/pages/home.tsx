@@ -49,7 +49,7 @@ export default function Home() {
               {/* Left: Text */}
               <div className="pb-16 lg:pb-24">
                 <RevealSection delay={0}>
-                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-sm font-medium text-teal-700 mb-8">
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-rose-50 border border-rose-100 text-sm font-medium text-rose-800 mb-8">
                     <span className="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
                     World's 1st Board Game Played During Live Sports
                   </div>
@@ -58,7 +58,7 @@ export default function Home() {
                 <RevealSection delay={100}>
                   <h1 className="text-5xl sm:text-6xl font-bold tracking-tight text-foreground mb-6 leading-[1.1]">
                     Make Watching Sports{" "}
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-emerald-500">
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-700 to-red-800">
                       Fun for Everyone
                     </span>
                   </h1>
@@ -94,7 +94,7 @@ export default function Home() {
               {/* Right: Hero product image */}
               <RevealSection direction="right" className="hidden lg:block">
                 <div className="relative">
-                  <div className="absolute inset-0 bg-gradient-to-tl from-teal-100/60 to-transparent rounded-3xl blur-3xl -z-10 scale-110" />
+                  <div className="absolute inset-0 bg-gradient-to-tl from-rose-100/60 to-transparent rounded-3xl blur-3xl -z-10 scale-110" />
                   <img
                     src={imgFront}
                     alt="Live Board Game Football Edition – Box Front"
@@ -121,7 +121,7 @@ export default function Home() {
               </RevealSection>
 
               <RevealSection direction="right">
-                <div className="bg-gradient-to-br from-teal-50 to-emerald-50 rounded-3xl p-10 border border-teal-100 h-full">
+                <div className="bg-gradient-to-br from-rose-50 to-red-50 rounded-3xl p-10 border border-rose-100 h-full">
                   <div className="text-4xl mb-5">🏆</div>
                   <h3 className="text-2xl font-bold mb-4">The Solution</h3>
                   <p className="text-lg text-muted-foreground leading-relaxed">
@@ -153,7 +153,7 @@ export default function Home() {
                 { icon: <Trophy className="w-6 h-6 text-primary" />, title: "Predict. Play. Win.", desc: "Predict the next play correctly and collect chips from every wrong prediction. Most chips wins." },
               ].map((item, i) => (
                 <RevealSection key={i} delay={i * 100} className="h-full">
-                  <div className="h-full bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:border-teal-100 transition-colors hover:shadow-sm">
+                  <div className="h-full bg-gray-50 rounded-3xl p-8 border border-gray-100 hover:border-rose-100 transition-colors hover:shadow-sm">
                     <div className="w-12 h-12 rounded-2xl bg-white shadow-sm flex items-center justify-center mb-6 border border-gray-100">
                       {item.icon}
                     </div>
@@ -186,7 +186,7 @@ export default function Home() {
                   ].map((step, i) => (
                     <RevealSection key={i} delay={i * 150} direction="left">
                       <div className="flex gap-6 group">
-                        <div className="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-br from-teal-500 to-emerald-600 flex items-center justify-center font-bold text-white shadow-md group-hover:scale-110 transition-transform">
+                        <div className="flex-shrink-0 w-12 h-12 rounded-full bg-gradient-to-br from-rose-700 to-red-800 flex items-center justify-center font-bold text-white shadow-md group-hover:scale-110 transition-transform">
                           {step.num}
                         </div>
                         <div>
@@ -218,7 +218,7 @@ export default function Home() {
           <div className="max-w-7xl mx-auto">
             <RevealSection>
               <div className="text-center mb-16">
-                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-teal-50 border border-teal-100 text-sm font-medium text-teal-700 mb-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-rose-50 border border-rose-100 text-sm font-medium text-rose-800 mb-6">
                   <Layers className="w-4 h-4" />
                   The Live Board Game Universe
                 </div>
@@ -234,7 +234,7 @@ export default function Home() {
                 <RevealSection key={i} delay={i * 80}>
                   <div className={`rounded-2xl p-6 text-center border transition-all ${
                     sport.available
-                      ? 'bg-gradient-to-br from-teal-500 to-emerald-600 border-teal-400 text-white shadow-lg shadow-teal-200'
+                      ? 'bg-gradient-to-br from-rose-700 to-red-800 border-rose-600 text-white shadow-lg shadow-rose-200'
                       : 'bg-white border-gray-100 text-foreground'
                   }`}>
                     <div className="text-3xl mb-3">{sport.emoji}</div>
@@ -319,7 +319,7 @@ export default function Home() {
 
         {/* FINAL CTA */}
         <section className="py-32 px-4 sm:px-6 lg:px-8 relative overflow-hidden bg-gray-50/50 border-t border-black/[0.02]">
-          <div className="absolute inset-0 bg-gradient-to-b from-transparent to-teal-50/40 -z-10" />
+          <div className="absolute inset-0 bg-gradient-to-b from-transparent to-rose-50/40 -z-10" />
           <div className="max-w-4xl mx-auto text-center">
             <RevealSection>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight">
@@ -354,7 +354,7 @@ export default function Home() {
             {/* Brand */}
             <div className="flex-1">
               <div className="flex items-center gap-2 mb-3">
-                <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-teal-500 to-emerald-500 flex items-center justify-center">
+                <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-rose-700 to-red-800 flex items-center justify-center">
                   <div className="w-2.5 h-2.5 rounded-full bg-white" />
                 </div>
                 <span className="font-bold text-xl">Live Board Game</span>
