@@ -1,0 +1,8 @@
+[build]
+command = "pnpm --filter @workspace/liveboardgame... run build"
+publish = "artifacts/liveboardgame/dist/public"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
